@@ -17,7 +17,7 @@ export default function mount({ parentElement, data }) {
   const sections = (p) => (p.sections || []).map(([title, body]) => '<div class="case-section"><h4>' + esc(title) + '</h4><p>' + esc(body) + '</p></div>').join("");
   const repo = (p) =>
     '<a target="_blank" rel="noopener" href="' +
-    esc(c.github + "/" + p.repo) +
+    esc(p.url || (c.github + "/" + p.repo)) +
     '">' +
     esc(p.link || "Source code") +
     " ↗</a>";
@@ -96,6 +96,12 @@ export default function mount({ parentElement, data }) {
         "</div></details>",
     )
     .join("");
+
+  $("#experience-list").innerHTML = c.experience.map(p => '<article class="experience-entry"><p class="kicker">' + esc(p.place) + '</p><h3>' + esc(p.title) + '</h3><p class="role">' + esc(p.role + ' · ' + p.date) + '</p><p>' + esc(p.body) + '</p>' + sections(p) + '</article>').join("");
+  $("#leadership-list").innerHTML = c.leadership.map(([title,role,body]) => '<article class="achievement"><h3>' + esc(title) + '</h3><p class="role">' + esc(role) + '</p><p>' + esc(body) + '</p></article>').join("");
+  $("#honors-list").innerHTML = c.honors.map(t => '<li>' + esc(t) + '</li>').join("");
+  $("#certifications-list").innerHTML = c.certifications.map(t => '<li>' + esc(t) + '</li>').join("");
+  $("#skills-list").innerHTML = c.skills.map(([title,body]) => '<div class="skill-row"><dt>' + esc(title) + '</dt><dd>' + esc(body) + '</dd></div>').join("");
   const search = $("input[type=search]"),
     select = $("select");
   for (const t of new Set(c.projects.map((p) => p.tag)))
@@ -118,9 +124,9 @@ export default function mount({ parentElement, data }) {
             "</span><h3>" +
             esc(p.title) +
             "</h3></div><div><p>" +
-            esc(p.body) +
+            (p.date ? '<span class="project-date">' + esc(p.date) + '</span>' : '') + esc(p.body) +
             '</p><p class="project-tools">' + esc((p.tools || []).join(' · ')) + '</p><details class="case-study"><summary><strong>Read project details</strong><span class="sign"></span></summary><div class="case-content">' + sections(p) + '</div></details><div class="links">' +
-            repo(p) +
+            (p.repo || p.url ? repo(p) : '') +
             (p.game ? invite(p.game) : "") +
             "</div></div></article>",
         )
@@ -189,7 +195,7 @@ export default function mount({ parentElement, data }) {
   };
   document.addEventListener("visibilitychange", visibility);
   const section = location.hash.slice(1) || data.section;
-  if (["research", "playground", "projects", "about"].includes(section))
+  if (["research", "playground", "projects", "about", "experience", "leadership", "honors", "credentials"].includes(section))
     requestAnimationFrame(() => $("#" + section).scrollIntoView());
   return () => {
     document.removeEventListener("visibilitychange", visibility);

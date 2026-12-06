@@ -98,6 +98,161 @@
   ],
   "projects": [
     {
+      "title": "Platinum Chemotherapy Response Prediction",
+      "tag": "Computational biology",
+      "body": "I developed a classical and quantum machine learning pipeline using TCGA breast, lung, and ovarian cohorts spanning 1,932 patients and 323,925 somatic mutations.",
+      "sections": [
+        [
+          "Methods",
+          "I generated COSMIC SBS96 profiles with SigProfiler and compared logistic regression, random forest, XGBoost, and QSVC through cross-validation."
+        ],
+        [
+          "Research continuation",
+          "The project began through Non-Trivial, continued with the University of Edinburgh, and now includes clinical validation work at Harvard University using independent patient data."
+        ],
+        [
+          "Writing",
+          "I authored “Quantum and Classical Machine Learning for Predicting Platinum Chemotherapy Response Using COSMIC Mutational Signatures,” available as an SSRN preprint. A preprint is not a claim of peer-reviewed publication."
+        ],
+        [
+          "Current work",
+          "Clinical response definitions and independent validation remain central to interpreting the models. Source code is currently private."
+        ]
+      ],
+      "tools": [
+        "Python",
+        "SigProfiler",
+        "TCGA",
+        "Qiskit",
+        "XGBoost"
+      ],
+      "url": "https://ssrn.com/abstract=7335979",
+      "link": "Read the SSRN preprint"
+    },
+    {
+      "title": "Microgravity Fibrin Clot Study",
+      "tag": "Experimental design",
+      "body": "As Co-Principal Investigator, I led a five-person team designing an ISS Type 3 FME clot formation investigation.",
+      "sections": [
+        [
+          "My role",
+          "I led protocol design, materials planning, and development of the analysis framework for studying fibrin clot formation in microgravity."
+        ],
+        [
+          "Recognition and status",
+          "The investigation was a national finalist in the spaceflight experiment program. This describes the proposal and experimental design achievement; no completed spaceflight or experimental findings are claimed."
+        ]
+      ],
+      "tools": [
+        "Protocol development",
+        "Experimental design",
+        "Materials planning"
+      ]
+    },
+    {
+      "title": "SENTInEL",
+      "tag": "Robotics",
+      "body": "As Lead Researcher, I developed a search and rescue robot combining teleoperation with YOLO detection on an NVIDIA Jetson Nano.",
+      "sections": [
+        [
+          "Implementation",
+          "I integrated computer vision and operator control into a search and rescue prototype."
+        ],
+        [
+          "Safety logic",
+          "I implemented logic that preserves operator override and emergency stop capabilities, keeping a human operator able to intervene."
+        ]
+      ],
+      "tools": [
+        "YOLO",
+        "NVIDIA Jetson Nano",
+        "Computer vision",
+        "Teleoperation"
+      ]
+    },
+    {
+      "title": "Visual Malware Classification",
+      "tag": "Machine learning",
+      "body": "As Lead Researcher, I engineered a CNN pipeline that converts executables into images for malware detection.",
+      "sections": [
+        [
+          "Approach",
+          "The pipeline represents executable files as images and applies a convolutional neural network for classification."
+        ],
+        [
+          "Interpretation",
+          "I used Grad-CAM to inspect image regions contributing to model predictions."
+        ],
+        [
+          "Recognition",
+          "The project received Best at Fair and Best in Category recognition. No unverified accuracy figure is presented."
+        ]
+      ],
+      "tools": [
+        "Python",
+        "CNNs",
+        "Grad-CAM",
+        "Computer vision"
+      ]
+    },
+    {
+      "title": "Black Hole Structure Reconstruction",
+      "tag": "Scientific computing",
+      "body": "I built Python 2D and 3D simulations of accretion disks and event horizons using NASA Hubble and Harvard research data.",
+      "sections": [
+        [
+          "My contributions",
+          "From June to August 2025, I developed simulation models and evaluated them through data analysis."
+        ],
+        [
+          "Scope",
+          "This project explores computational modeling and visualization of black hole structures. It does not claim a new observational discovery."
+        ]
+      ],
+      "tools": [
+        "Python",
+        "Numerical modeling",
+        "2D/3D visualization",
+        "Data analysis"
+      ]
+    },
+    {
+      "title": "Technology for Animal Welfare",
+      "tag": "Interdisciplinary research",
+      "body": "From November 2025 to February 2026, I worked in a four-person team analyzing captive animal welfare challenges.",
+      "sections": [
+        [
+          "Team investigation",
+          "We considered technological and psychological interventions and explored how different approaches could address welfare challenges."
+        ]
+      ],
+      "tools": [
+        "Research synthesis",
+        "Team collaboration"
+      ]
+    },
+    {
+      "title": "Next Frontiers Education",
+      "tag": "Education",
+      "body": "I founded an education access nonprofit and led a four-person team from concept to launch.",
+      "sections": [
+        [
+          "Building the organization",
+          "I built its website, designed programs, and managed launch documentation, outreach, and tutor recruitment."
+        ],
+        [
+          "Leadership",
+          "I serve as Founder and President, beginning in July 2025."
+        ]
+      ],
+      "tools": [
+        "Web development",
+        "Program design",
+        "Outreach",
+        "Team leadership"
+      ]
+    },
+    {
       "title": "Sicherman Dice HUBO",
       "tag": "Optimization",
       "repo": "SichermanDiceHUBO",
@@ -129,7 +284,7 @@
       ]
     },
     {
-      "title": "Java ECG Analyzer",
+      "title": "Project ECHO | Java ECG Analyzer",
       "tag": "Signal processing",
       "repo": "CSA_EKG",
       "body": "I extract waveforms from ECG images, use heuristics to identify QRS features, and visualize rhythm regularity in Swing. I built this for educational use.",
@@ -156,7 +311,8 @@
         "Swing",
         "Image processing",
         "Signal analysis"
-      ]
+      ],
+      "date": "October–November 2025"
     },
     {
       "title": "DMEF Bright-Region Analysis",
@@ -218,5 +374,130 @@
         "GitHub Pages"
       ]
     }
+  ],
+  "experience": [
+    {
+      "title": "Clinical Validation of Chemotherapy Response Models",
+      "place": "Harvard University",
+      "role": "Researcher",
+      "date": "Present",
+      "body": "My research focuses on independent patient data, including treatment and response information, to investigate whether platinum chemotherapy response models generalize beyond TCGA cohorts.",
+      "sections": [
+        [
+          "Research direction",
+          "I am investigating clinical validation as a continuation of the platinum chemotherapy project. The aim is to assess generalization and inform future work toward more personalized cancer treatment."
+        ]
+      ]
+    },
+    {
+      "title": "Classical and Quantum Machine Learning",
+      "place": "Non-Trivial → University of Edinburgh",
+      "role": "Researcher",
+      "date": "Present",
+      "body": "I began the platinum chemotherapy project through Non-Trivial and continued with the University of Edinburgh, with clinical guidance from Prof. Charlie Gourley. I built mutation-processing, feature-preparation, and evaluation workflows comparing classical models with quantum kernel methods."
+    },
+    {
+      "title": "Pangenome Graph Optimization",
+      "place": "University of Oxford",
+      "role": "Lead Researcher",
+      "date": "April 2026–Present",
+      "body": "I implement higher-order optimization models for pangenome graphs and investigate variable overhead under quantum hardware constraints, connecting genomic workflows with graph traversal and sequence alignment."
+    },
+    {
+      "title": "NP-Hard Optimization",
+      "place": "Arizona State University and Dell",
+      "role": "Researcher",
+      "date": "June 2025–Present",
+      "body": "I build CPLEX and quantum annealing models, develop Traveling Salesman Problem datasets, and benchmark solution quality and efficiency. My contributions include implementation, analysis, and substantial portions of a coauthored paper.",
+      "sections": [
+        [
+          "Related research",
+          "The research chapters below describe my supply chain QUBO and HUBO work through ASU SCENE. The coauthored paper is described as research work here without implying an unconfirmed publication status."
+        ]
+      ]
+    },
+    {
+      "title": "AI Systems, Robotics, and Privacy",
+      "place": "Grand Canyon University",
+      "role": "Researcher",
+      "date": "August 2025–Present",
+      "body": "I investigate independent and coordinated AI systems for robotics and contribute AI curriculum project frameworks. I also worked on deidentifying sensitive information for a pretherapist application and applying AI to a prototype malware detection system."
+    }
+  ],
+  "leadership": [
+    [
+      "Next Frontiers Education",
+      "Founder and President · July 2025–Present",
+      "Founded an education access nonprofit; led four team members from concept to launch, built the website, designed programs, and coordinated documentation, outreach, and tutor recruitment."
+    ],
+    [
+      "SkillsUSA Region 2",
+      "Parliamentarian · July 2025–Present",
+      "Represented 7,000 members and supported officer governance, parliamentary procedure, and structured decision-making."
+    ],
+    [
+      "SkillsUSA Engineering Chapter",
+      "Vice President · October 2024–Present",
+      "Coordinated events, fundraising, and national conference travel for 400+ members with three fellow officers."
+    ],
+    [
+      "Cybersecurity Club",
+      "Founder and President · August 2024–Present",
+      "Led 30+ members and four officers, raised hundreds of dollars, and developed industry partnerships."
+    ],
+    [
+      "Science Olympiad",
+      "Founder and Secretary · August 2024–Present",
+      "Helped build a 30+ member chapter with four officers and coordinated outreach, fundraising, and competitive preparation."
+    ],
+    [
+      "Congressional App Challenge",
+      "National Ambassador · August–December 2025",
+      "Delivered presentations and outreach promoting app development and technology innovation."
+    ],
+    [
+      "Community Volunteering",
+      "400 hours",
+      "Supported educational programs and events through Phoenix Public Library, its Youth Committee, and the Arizona Science Center."
+    ]
+  ],
+  "honors": [
+    "1st Place, Biomedical Engineering, Science and Engineering Fair · February 2026",
+    "Gold, Engineering Design, SkillsUSA · February 2025",
+    "AIME Qualifier · 2024 and 2025",
+    "National Top 25, Math League · March 2025",
+    "International Top 25, International Math Bowl · October 2024",
+    "International Top 20, CALICO Informatics Competition · March 2025",
+    "International Top 50, MIT Informatics Tournament · March 2025",
+    "Bronze Division, USA Computing Olympiad · January 2025",
+    "Arizona State Champion, Purple Comet · April 2025",
+    "Astronomy Invitational Wins, Science Olympiad · November 2025"
+  ],
+  "certifications": [
+    "IT Specialist, Pearson VUE: Python (November 2024), Java (December 2025), Artificial Intelligence (December 2025), JavaScript (May 2025).",
+    "Autodesk Fusion Certified User (January 2024): CAD, sketching, part and assembly modeling, and preparation for 3D printing.",
+    "IBM Foundational Credentials (May 2025): Quantum Enigmas; Artificial Intelligence Fundamentals; Cybersecurity Fundamentals; Information Technology Fundamentals."
+  ],
+  "skills": [
+    [
+      "Languages",
+      "Python, Java, C, C++, JavaScript, HTML/CSS"
+    ],
+    [
+      "Research tools",
+      "Qiskit, CPLEX, MATLAB, Excel, SigProfiler, data analysis, numerical modeling"
+    ],
+    [
+      "AI and systems",
+      "Classical and quantum ML, CNNs, YOLO, Grad-CAM, computer vision, vector databases, cloud computing, biomedical image and signal analysis"
+    ],
+    [
+      "Engineering",
+      "Autodesk Fusion, CAD, prototyping, experimental design, protocol development, laboratory safety, research documentation"
+    ],
+    [
+      "Additional",
+      "Technical communication, parliamentary procedure, program coordination, intermediate Spanish"
+    ]
   ]
 }

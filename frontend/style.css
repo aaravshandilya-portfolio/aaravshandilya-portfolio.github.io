@@ -444,3 +444,17 @@ dialog button {
 /* Expanded research and software case studies */
 #folio h4{font:600 15px/1.4 Arial,sans-serif;margin:24px 0 6px;letter-spacing:.02em}
 .case-section{max-width:76ch}.project-tools{color:#dec38c;font-size:13px}.case-study{margin:18px 0;padding:14px 0}.case-study summary{grid-template-columns:1fr auto;gap:16px}.case-study summary strong{font:400 19px/1.4 Georgia,serif}.case-content{padding-bottom:12px}.project>div{min-width:0}.case-section p{overflow-wrap:anywhere}
+
+/* Resume experience and accomplishments */
+#experience,#honors{background:#e9e4d8;color:#171d16}
+#experience .kicker,#honors .kicker{color:#686137}
+.experience-entry,.achievement{border-top:1px solid #858675;padding:28px 0}
+.experience-entry>p,.achievement>p{max-width:78ch;margin:14px 0!important}
+#folio .role{font:13px/1.6 ui-monospace,monospace}
+#honors-list,#certifications-list{padding-left:22px;max-width:85ch}
+#honors-list li,#certifications-list li{padding:9px 0}
+.skill-row{display:grid;grid-template-columns:170px 1fr;gap:24px;border-top:1px solid #858675;padding:18px 0;max-width:90ch}
+.skill-row dt{font-weight:600}.skill-row dd{margin:0}
+.project-date{display:block;font:12px/1.6 ui-monospace,monospace;margin-bottom:12px;color:#dec38c}
+header{flex-wrap:wrap}nav{flex-wrap:wrap;row-gap:10px}
+@media(max-width:660px){.skill-row{grid-template-columns:1fr;gap:8px}header nav{gap:12px}header{padding-block:18px}}
