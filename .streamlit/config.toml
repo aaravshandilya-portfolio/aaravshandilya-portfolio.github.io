@@ -1,0 +1,8 @@
+[theme]
+base="dark"
+backgroundColor="#141914"
+primaryColor="#d6bc83"
+[client]
+toolbarMode="minimal"
+[browser]
+gatherUsageStats=false

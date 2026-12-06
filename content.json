@@ -1,0 +1,68 @@
+{
+  "name": "Aarav Shandilya",
+  "intro": "I explore how mathematics and computation can help solve problems in biology and optimization.",
+  "github": "https://github.com/aaravshandilya",
+  "email": "aaravshandilya@gmail.com",
+  "about": "I’m a student in the CREST program at Paradise Valley High School in Phoenix, Arizona. I like problems where choosing what to measure is as interesting as writing the solver. A small instance I can check by hand is often where I start.",
+  "performance": [],
+  "chapters": [
+    {
+      "title": "Optimizing Systems",
+      "place": "Arizona State University SCENE",
+      "question": "Which hubs should a supply chain use?",
+      "interest": "Opening a hub can shorten a delivery route while adding a fixed cost. I want to understand how those competing costs change the network a solver chooses.",
+      "work": "With Dr. Gil Speyer and Dr. John Fowler, I formulate supply chain decisions as QUBO and HUBO problems. I generate datasets in Python, run annealing methods, and compare the resulting networks with IBM CPLEX solutions.",
+      "limit": "I compare feasibility and objective values on matched instances. Runtime claims need a documented solver configuration and stopping rule.",
+      "repo": "HUBO_SCENE",
+      "link": "Supply chain formulation"
+    },
+    {
+      "title": "Reading Biological Signals",
+      "place": "Non-Trivial → University of Edinburgh",
+      "question": "Can a tumor’s mutation patterns tell us how it might respond to platinum chemotherapy?",
+      "interest": "A prediction is only as meaningful as the clinical outcome it describes. I’m interested in how the definition of response affects what a model learns.",
+      "work": "I began this project through Non-Trivial and continued with clinical guidance from Prof. Charlie Gourley at Edinburgh. I processed TCGA whole-exome data from breast, lung, and ovarian cancers into SBS96 profiles and compared logistic regression, random forest, XGBoost, and quantum support vector classification.",
+      "limit": "I’m refining the response labels and validation plan. Whether these predictions generalize to an independent patient cohort remains an open question.",
+      "game": "Genomele"
+    },
+    {
+      "title": "Navigating Genomes",
+      "place": "University of Oxford",
+      "question": "How small can a polynomial model of a pangenome walk become while preserving its score?",
+      "interest": "A graph lets several genomes share a stretch of sequence and then diverge. Encoding a walk through those branches gives me a concrete way to study the cost of reducing polynomial degree.",
+      "work": "With Dr. Sergii Strelchuk, I built a PGGB-based Snakemake pipeline and an exact dynamic programming baseline to check higher-order binary optimization models.",
+      "limit": "On one 50-variable instance, D5 added 29 auxiliary variables and D6 added 20. Both preserved the objective at the lifted dynamic programming solution. This single check leaves equivalence across other assignments and instances open.",
+      "repo": "PangenomeHUBOPipeline-ModifiedPaper",
+      "link": "Pipeline repository",
+      "note": "The default README describes the earlier Minigraph-Cactus workflow.",
+      "game": "Genome Runner"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Sicherman Dice HUBO",
+      "tag": "Optimization",
+      "repo": "SichermanDiceHUBO",
+      "body": "I encoded the dice-matching problem as a degree-four binary objective and used OpenJij simulated annealing to search. The known Sicherman structure restricts one die’s candidates. I check each result against all 36 outcomes.",
+      "game": "Dice Lab"
+    },
+    {
+      "title": "Java ECG Analyzer",
+      "tag": "Signal processing",
+      "repo": "CSA_EKG",
+      "body": "I extract waveforms from ECG images, use heuristics to identify QRS features, and visualize rhythm regularity in Swing. I built this for educational use."
+    },
+    {
+      "title": "DMEF Bright-Region Analysis",
+      "tag": "Imaging",
+      "repo": "dmef-analysis",
+      "body": "I built a Streamlit tool to measure bright regions within sample wells. It exports RGB statistics and annotated images for exploratory measurement."
+    },
+    {
+      "title": "NicoMach",
+      "tag": "Web",
+      "repo": "nicomach",
+      "body": "I built a React and Tailwind marketing site with an interactive demonstration and a self-contained HTML build."
+    }
+  ]
+}

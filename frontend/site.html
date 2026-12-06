@@ -1,0 +1,80 @@
+<main id="folio">
+  <header>
+    <a href="#opening" class="mark" aria-label="Aarav Shandilya, home"
+      >AS<span>.</span></a
+    >
+    <nav aria-label="Portfolio">
+      <a href="#research">Research</a><a href="#projects">Projects</a
+      ><a href="#playground">Playground</a><a href="#about">About</a>
+    </nav>
+  </header>
+  <section id="opening">
+    <div class="hero">
+      <div class="identity">
+        <p class="kicker">Research portfolio <i></i> Phoenix, AZ</p>
+        <h1>Aarav<br />Shandilya</h1>
+        <p id="intro"></p>
+        <div class="actions">
+          <a class="primary" href="#research">Explore research ↓</a
+          ><a href="#playground">Play the lab ↗</a>
+        </div>
+      </div>
+      <figure>
+        <div class="etch" aria-hidden="true"></div>
+        <img id="portrait" alt="Aarav Shandilya" />
+        <figcaption>Paradise Valley High School · CREST</figcaption>
+      </figure>
+    </div>
+    <div class="foliofoot">
+      <span>↓ &nbsp; Scroll to the chapters</span><a class="github">GitHub ↗</a>
+    </div>
+  </section>
+  <section id="research">
+    <p class="kicker">Field notes <i></i> Research</p>
+    <h2>Research chapters</h2>
+    <div id="chapters"></div>
+  </section>
+  <section id="projects">
+    <p class="kicker">Software</p>
+    <h2>Selected projects</h2>
+    <div class="filter">
+      <input
+        type="search"
+        aria-label="Search projects"
+        placeholder="Search projects"
+      /><select aria-label="Filter by discipline">
+        <option value="">All disciplines</option>
+      </select>
+    </div>
+    <div id="projectlist"></div>
+  </section>
+  <section id="playground">
+    <p class="kicker">Experiments you can play</p>
+    <h2>The Playground</h2>
+    <div class="games"></div>
+  </section>
+  <section id="about">
+    <p class="kicker">About</p>
+    <h2>How I work</h2>
+    <p class="large" id="bio"></p>
+    <p>
+      My toolkit includes Python, Java, Snakemake, OpenJij, IBM CPLEX, and
+      scikit-learn.
+    </p>
+    <a id="resume">Read my résumé ↗</a>
+  </section>
+  <footer>
+    <div>
+      <p class="kicker">Contact</p>
+      <a id="email"></a>
+    </div>
+    <a class="github">GitHub ↗</a>
+  </footer>
+  <dialog aria-labelledby="gameTitle">
+    <div class="dialogtop">
+      <span class="kicker">Playground</span><button id="exit">Exit ×</button>
+    </div>
+    <h2 id="gameTitle"></h2>
+    <div id="stage"></div>
+  </dialog>
+</main>
