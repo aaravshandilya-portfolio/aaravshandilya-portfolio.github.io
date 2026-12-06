@@ -14,7 +14,25 @@
       "work": "With Dr. Gil Speyer and Dr. John Fowler, I formulate supply chain decisions as QUBO and HUBO problems. I generate datasets in Python, run annealing methods, and compare the resulting networks with IBM CPLEX solutions.",
       "limit": "I compare feasibility and objective values on matched instances. Runtime claims need a documented solver configuration and stopping rule.",
       "repo": "HUBO_SCENE",
-      "link": "Supply chain formulation"
+      "link": "Supply chain formulation",
+      "sections": [
+        [
+          "Research focus",
+          "I study how supply chain decisions can be expressed as binary optimization problems. A hub may reduce transport distances while adding an opening cost, so the objective must represent competing costs and constraints together."
+        ],
+        [
+          "My contributions",
+          "I develop Python formulations, generate problem instances, run annealing experiments, and compare candidate solutions with IBM CPLEX. My work spans quadratic (QUBO) and higher-order (HUBO) representations."
+        ],
+        [
+          "Workflow",
+          "I start with an instance, encode decisions and penalties, run the solver, then decode its binary assignment into a network. Feasibility checks and objective comparisons are necessary before interpreting runtime."
+        ],
+        [
+          "Tools",
+          "Python, OpenJij, IBM CPLEX, and ASU high-performance computing resources. The supporting repository includes a dataset generator, example data, a sample HUBO implementation, and a formulation document."
+        ]
+      ]
     },
     {
       "title": "Reading Biological Signals",
@@ -23,7 +41,25 @@
       "interest": "A prediction is only as meaningful as the clinical outcome it describes. I’m interested in how the definition of response affects what a model learns.",
       "work": "I began this project through Non-Trivial and continued with clinical guidance from Prof. Charlie Gourley at Edinburgh. I processed TCGA whole-exome data from breast, lung, and ovarian cancers into SBS96 profiles and compared logistic regression, random forest, XGBoost, and quantum support vector classification.",
       "limit": "I’m refining the response labels and validation plan. Whether these predictions generalize to an independent patient cohort remains an open question.",
-      "game": "Genomele"
+      "game": "Genomele",
+      "sections": [
+        [
+          "Research focus",
+          "Platinum chemotherapy response varies across patients. I investigate whether the patterns of single-base substitutions in a tumor provide useful predictive information, comparing classical machine learning with quantum support vector classification."
+        ],
+        [
+          "My contributions",
+          "I began the project through Non-Trivial and continued the research with the University of Edinburgh, with clinical guidance from Prof. Charlie Gourley. I processed TCGA mutation data for breast, lung, and ovarian cancers and constructed SBS96 profiles."
+        ],
+        [
+          "How the analysis works",
+          "SBS96 groups single-base substitutions into 96 categories using the substitution and its neighboring bases. These profiles become features for logistic regression, random forest, XGBoost, and quantum support vector classification."
+        ],
+        [
+          "Current direction",
+          "I am refining the clinical endpoint, including how response is assessed and when it is recorded, and planning independent validation and subgroup analysis. Cross-validation is a development step; it does not establish clinical usefulness. Source code is currently private."
+        ]
+      ]
     },
     {
       "title": "Navigating Genomes",
@@ -35,7 +71,29 @@
       "repo": "PangenomeHUBOPipeline-ModifiedPaper",
       "link": "Pipeline repository",
       "note": "The default README describes the earlier Minigraph-Cactus workflow.",
-      "game": "Genome Runner"
+      "game": "Genome Runner",
+      "sections": [
+        [
+          "Research focus",
+          "A pangenome graph represents shared sequence and variation across genomes. I investigate binary polynomial models of walks through these graphs and the auxiliary-variable cost of lowering polynomial degree."
+        ],
+        [
+          "My contributions",
+          "At the University of Oxford, with Dr. Sergii Strelchuk, I built a PGGB-based Snakemake workflow, developed an exact dynamic programming baseline, and investigated D5 and D6 reductions. I also worked on synthetic genome generation to support controlled computational experiments."
+        ],
+        [
+          "Pipeline",
+          "The work connects graph construction and graph-derived information to an oriented HUBO representation. An earlier repository workflow uses Minigraph-Cactus, simulated held-out reads, graph mapping, coverage annotation, copy-number estimation, and polynomial validation; later experiments focus on PGGB and degree reduction."
+        ],
+        [
+          "Reported experiment",
+          "For one original 50-variable instance, D5 introduced 29 auxiliaries (79 total variables) and D6 introduced 20 (70 total). D6 used nine fewer auxiliaries in this instance. Both preserved the objective value at the lifted exact dynamic programming solution."
+        ],
+        [
+          "Interpretation",
+          "The comparison measures overhead and checks consistency at a known solution. It does not by itself prove equivalence over all assignments or demonstrate quantum speedup. Broader benchmarking and validation remain part of the research."
+        ]
+      ]
     }
   ],
   "projects": [
@@ -44,25 +102,121 @@
       "tag": "Optimization",
       "repo": "SichermanDiceHUBO",
       "body": "I encoded the dice-matching problem as a degree-four binary objective and used OpenJij simulated annealing to search. The known Sicherman structure restricts one die’s candidates. I check each result against all 36 outcomes.",
-      "game": "Dice Lab"
+      "game": "Dice Lab",
+      "sections": [
+        [
+          "The problem",
+          "Can two dice with nonstandard positive-integer face labels produce exactly the same sum frequencies as two ordinary six-sided dice? The target contains 36 equally likely face pairs."
+        ],
+        [
+          "Implementation",
+          "I use one-hot binary variables for candidate face labels. Squaring the mismatch between target and candidate sum counts produces terms up to degree four; additional penalties enforce one label per face."
+        ],
+        [
+          "Search and verification",
+          "OpenJij simulated annealing searches the HUBO. The program decodes the assignment, checks one-hot validity, and enumerates all 36 outcomes to compare the entire sum distribution."
+        ],
+        [
+          "Scope",
+          "The code restricts one die to labels 1–4 using the known Sicherman structure. This is a computational formulation and search demonstration, not a new discovery of the dice. Dice Lab lets visitors explore the distribution directly."
+        ]
+      ],
+      "tools": [
+        "Python",
+        "OpenJij",
+        "HUBO",
+        "Simulated annealing"
+      ]
     },
     {
       "title": "Java ECG Analyzer",
       "tag": "Signal processing",
       "repo": "CSA_EKG",
-      "body": "I extract waveforms from ECG images, use heuristics to identify QRS features, and visualize rhythm regularity in Swing. I built this for educational use."
+      "body": "I extract waveforms from ECG images, use heuristics to identify QRS features, and visualize rhythm regularity in Swing. I built this for educational use.",
+      "sections": [
+        [
+          "The problem",
+          "An ECG image contains a drawn signal rather than a ready-to-use time series. This project explores how to recover a waveform and locate its prominent features."
+        ],
+        [
+          "Implementation",
+          "The Java pipeline loads an image, applies grayscale and thresholding operations, extracts and smooths amplitude samples, and uses heuristic peak detection to identify Q, R, and S features."
+        ],
+        [
+          "Software structure",
+          "Separate classes handle signals, peaks, image processing, QRS classification, and rhythm analysis. A command-line runner supports image input, and a Swing viewer displays the extracted signal and detected features."
+        ],
+        [
+          "What it demonstrates",
+          "The project combines object-oriented Java, image processing, signal representation, and RR-interval regularity checks. It works best with a clear dark waveform on a light background; image scaling and feature localization remain heuristic. It is educational software, not a clinical diagnostic tool."
+        ]
+      ],
+      "tools": [
+        "Java",
+        "Swing",
+        "Image processing",
+        "Signal analysis"
+      ]
     },
     {
       "title": "DMEF Bright-Region Analysis",
       "tag": "Imaging",
       "repo": "dmef-analysis",
-      "body": "I built a Streamlit tool to measure bright regions within sample wells. It exports RGB statistics and annotated images for exploratory measurement."
+      "body": "I built a Streamlit tool to measure bright regions within sample wells. It exports RGB statistics and annotated images for exploratory measurement.",
+      "sections": [
+        [
+          "The problem",
+          "Comparing bright areas across well images requires consistent region selection and measurements that can be inspected and exported."
+        ],
+        [
+          "Implementation",
+          "The Streamlit interface accepts images or a ZIP, identifies wells, excludes reflective rims, and finds broad bright regions, brighter cores, and local peaks. Detection settings can be adjusted for review."
+        ],
+        [
+          "Measurements and outputs",
+          "The workflow measures original-pixel RGB averages, channel distributions, green-channel standard deviation, and relative variation. It exports numbered overlays, color keys, region tables, and run settings."
+        ],
+        [
+          "Scope",
+          "This is heuristic image segmentation. Camera RGB values are not calibrated physical fluorescence measurements, and detected regions are not verified colonies. The pilot has unconfirmed labels and repeated captures; no pathogen classifier or biological accuracy is claimed."
+        ]
+      ],
+      "tools": [
+        "Python",
+        "Streamlit",
+        "Image segmentation",
+        "CSV exports"
+      ]
     },
     {
       "title": "NicoMach",
       "tag": "Web",
       "repo": "nicomach",
-      "body": "I built a React and Tailwind marketing site with an interactive demonstration and a self-contained HTML build."
+      "body": "I built a React and Tailwind marketing site with an interactive demonstration and a self-contained HTML build.",
+      "sections": [
+        [
+          "The goal",
+          "Build a cohesive marketing website with a distinctive visual identity and a deployable interactive demonstration."
+        ],
+        [
+          "Implementation",
+          "The project uses React, TypeScript, and Tailwind with reusable section and interface components. Its styling uses shared color and typography tokens, contrasting section backgrounds, and restrained editorial layouts."
+        ],
+        [
+          "Build and deployment",
+          "A dedicated build process inlines the application into one self-contained HTML file. This avoids external asset-path dependencies when serving the site from a GitHub Pages repository subpath."
+        ],
+        [
+          "Interaction and scope",
+          "The site includes an interactive demonstration and motion preferences. Its documented contact form is client-side only until connected to an endpoint. This entry describes the website implementation, without claiming commercial adoption or financial results."
+        ]
+      ],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "GitHub Pages"
+      ]
     }
   ]
 }

@@ -440,3 +440,7 @@ dialog button {
     scroll-behavior: auto !important;
   }
 }
+
+/* Expanded research and software case studies */
+#folio h4{font:600 15px/1.4 Arial,sans-serif;margin:24px 0 6px;letter-spacing:.02em}
+.case-section{max-width:76ch}.project-tools{color:#dec38c;font-size:13px}.case-study{margin:18px 0;padding:14px 0}.case-study summary{grid-template-columns:1fr auto;gap:16px}.case-study summary strong{font:400 19px/1.4 Georgia,serif}.case-content{padding-bottom:12px}.project>div{min-width:0}.case-section p{overflow-wrap:anywhere}

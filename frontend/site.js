@@ -14,6 +14,7 @@ export default function mount({ parentElement, data }) {
           "'": "&#39;",
         })[ch],
     );
+  const sections = (p) => (p.sections || []).map(([title, body]) => '<div class="case-section"><h4>' + esc(title) + '</h4><p>' + esc(body) + '</p></div>').join("");
   const repo = (p) =>
     '<a target="_blank" rel="noopener" href="' +
     esc(c.github + "/" + p.repo) +
@@ -86,6 +87,7 @@ export default function mount({ parentElement, data }) {
         [p.interest, p.work, p.limit]
           .map((t) => "<p>" + esc(t) + "</p>")
           .join("") +
+        sections(p) +
         '<div class="links">' +
         (p.repo ? repo(p) : "") +
         (p.game ? invite(p.game) : "") +
@@ -102,7 +104,7 @@ export default function mount({ parentElement, data }) {
     const items = c.projects.filter(
       (p) =>
         (!select.value || p.tag === select.value) &&
-        [p.title, p.tag, p.body]
+        [p.title, p.tag, p.body, ...(p.tools || []), ...(p.sections || []).flat()]
           .join(" ")
           .toLowerCase()
           .includes(search.value.trim().toLowerCase()),
@@ -117,7 +119,7 @@ export default function mount({ parentElement, data }) {
             esc(p.title) +
             "</h3></div><div><p>" +
             esc(p.body) +
-            '</p><div class="links">' +
+            '</p><p class="project-tools">' + esc((p.tools || []).join(' · ')) + '</p><details class="case-study"><summary><strong>Read project details</strong><span class="sign"></span></summary><div class="case-content">' + sections(p) + '</div></details><div class="links">' +
             repo(p) +
             (p.game ? invite(p.game) : "") +
             "</div></div></article>",
